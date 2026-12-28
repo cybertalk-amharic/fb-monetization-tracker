@@ -1,0 +1,51 @@
+{
+  "generated_at_utc": "2026-12-28T03:50:49.902751+00:00",
+  "current": {
+    "date": "2026-12-28",
+    "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
+    "followers": 1308,
+    "unique_viewers_28d": 1777,
+    "recent_posts_analyzed": 17,
+    "total_interactions_recent": 61,
+    "reactions": 36,
+    "comments": 0,
+    "shares": 25,
+    "avg_engagement_per_post": 3.59,
+    "engagement_rate_pct": 0.27
+  },
+  "progress": {
+    "status": "FLAT / EARLY STAGE",
+    "days_tracked": 1,
+    "follower_delta_7d": 0,
+    "follower_delta_30d": 0,
+    "viewer_delta_7d": 0
+  },
+  "monetization": {
+    "readiness_score": 19,
+    "verdict": "Early Growth Stage \u2014 Focus on Original Reels & Community Engagement First",
+    "stars_eligible_estimate": false,
+    "subscriptions_eligible_estimate": false,
+    "sponsorship_viable": false,
+    "est_qualified_views_monthly": 1155,
+    "projected_monthly_ad_revenue_usd": {
+      "low": 0.58,
+      "high": 2.89
+    },
+    "projected_monthly_sponsorship_usd": 0.0
+  },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
+      "followers": 1308,
+      "unique_viewers_28d": 1777,
+      "recent_posts_analyzed": 17,
+      "total_interactions_recent": 61,
+      "reactions": 36,
+      "comments": 0,
+      "shares": 25,
+      "avg_engagement_per_post": 3.59,
+      "engagement_rate_pct": 0.27
+    }
+  ]
+}
