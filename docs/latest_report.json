@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-28T05:09:10.784830+00:00",
+  "generated_at_utc": "2026-12-28T12:43:35.671298+00:00",
   "current": {
     "date": "2026-12-28",
     "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
-    "followers": 1310,
-    "unique_viewers_28d": 1777,
-    "recent_posts_analyzed": 17,
-    "total_interactions_recent": 60,
-    "reactions": 36,
+    "followers": 1343,
+    "unique_viewers_28d": 2856,
+    "recent_posts_analyzed": 16,
+    "total_interactions_recent": 54,
+    "reactions": 12,
     "comments": 0,
-    "shares": 24,
-    "avg_engagement_per_post": 3.53,
-    "engagement_rate_pct": 0.27
+    "shares": 42,
+    "avg_engagement_per_post": 3.38,
+    "engagement_rate_pct": 0.25
   },
   "progress": {
     "status": "FLAT / EARLY STAGE",
@@ -21,15 +21,15 @@
     "viewer_delta_7d": 0
   },
   "monetization": {
-    "readiness_score": 19,
+    "readiness_score": 20,
     "verdict": "Early Growth Stage \u2014 Focus on Original Reels & Community Engagement First",
     "stars_eligible_estimate": false,
     "subscriptions_eligible_estimate": false,
     "sponsorship_viable": false,
-    "est_qualified_views_monthly": 1155,
+    "est_qualified_views_monthly": 1856,
     "projected_monthly_ad_revenue_usd": {
-      "low": 0.58,
-      "high": 2.89
+      "low": 0.93,
+      "high": 4.64
     },
     "projected_monthly_sponsorship_usd": 0.0
   },
@@ -37,15 +37,15 @@
     {
       "date": "2026-12-28",
       "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
-      "followers": 1310,
-      "unique_viewers_28d": 1777,
-      "recent_posts_analyzed": 17,
-      "total_interactions_recent": 60,
-      "reactions": 36,
+      "followers": 1343,
+      "unique_viewers_28d": 2856,
+      "recent_posts_analyzed": 16,
+      "total_interactions_recent": 54,
+      "reactions": 12,
       "comments": 0,
-      "shares": 24,
-      "avg_engagement_per_post": 3.53,
-      "engagement_rate_pct": 0.27
+      "shares": 42,
+      "avg_engagement_per_post": 3.38,
+      "engagement_rate_pct": 0.25
     }
   ]
 }
