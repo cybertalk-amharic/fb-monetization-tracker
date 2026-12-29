@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-28T17:14:04.770109+00:00",
+  "generated_at_utc": "2026-12-29T12:43:36.953176+00:00",
   "current": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
-    "followers": 1342,
-    "unique_viewers_28d": 2856,
-    "recent_posts_analyzed": 16,
-    "total_interactions_recent": 54,
-    "reactions": 12,
+    "followers": 1384,
+    "unique_viewers_28d": 4559,
+    "recent_posts_analyzed": 10,
+    "total_interactions_recent": 44,
+    "reactions": 13,
     "comments": 0,
-    "shares": 42,
-    "avg_engagement_per_post": 3.38,
-    "engagement_rate_pct": 0.25
+    "shares": 31,
+    "avg_engagement_per_post": 4.4,
+    "engagement_rate_pct": 0.32
   },
   "progress": {
-    "status": "FLAT / EARLY STAGE",
-    "days_tracked": 1,
-    "follower_delta_7d": 0,
-    "follower_delta_30d": 0,
-    "viewer_delta_7d": 0
+    "status": "GROWING",
+    "days_tracked": 2,
+    "follower_delta_7d": 42,
+    "follower_delta_30d": 42,
+    "viewer_delta_7d": 1703
   },
   "monetization": {
-    "readiness_score": 20,
+    "readiness_score": 16,
     "verdict": "Early Growth Stage \u2014 Focus on Original Reels & Community Engagement First",
     "stars_eligible_estimate": false,
     "subscriptions_eligible_estimate": false,
     "sponsorship_viable": false,
-    "est_qualified_views_monthly": 1856,
+    "est_qualified_views_monthly": 2963,
     "projected_monthly_ad_revenue_usd": {
-      "low": 0.93,
-      "high": 4.64
+      "low": 1.48,
+      "high": 7.41
     },
     "projected_monthly_sponsorship_usd": 0.0
   },
@@ -46,6 +46,19 @@
       "shares": 42,
       "avg_engagement_per_post": 3.38,
       "engagement_rate_pct": 0.25
+    },
+    {
+      "date": "2026-12-29",
+      "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
+      "followers": 1384,
+      "unique_viewers_28d": 4559,
+      "recent_posts_analyzed": 10,
+      "total_interactions_recent": 44,
+      "reactions": 13,
+      "comments": 0,
+      "shares": 31,
+      "avg_engagement_per_post": 4.4,
+      "engagement_rate_pct": 0.32
     }
   ]
 }
