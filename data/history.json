@@ -63,5 +63,18 @@
     "shares": 104,
     "avg_engagement_per_post": 6.59,
     "engagement_rate_pct": 0.45
+  },
+  {
+    "date": "2027-01-02",
+    "page_name": "Cyber Talk- \u12e8\u1233\u12ed\u1260\u122d \u12c8\u130d",
+    "followers": 1463,
+    "unique_viewers_28d": 8782,
+    "recent_posts_analyzed": 17,
+    "total_interactions_recent": 119,
+    "reactions": 13,
+    "comments": 0,
+    "shares": 106,
+    "avg_engagement_per_post": 7.0,
+    "engagement_rate_pct": 0.48
   }
 ]
